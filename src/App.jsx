@@ -104,7 +104,7 @@ function Hero() {
               <span></span>
               <span></span>
             </div>
-            <div className="profile-card__avatar"><img src="/public/profile.png" alt="" height={115} width={115} style={{borderRadius:"60px"}}/></div>
+            <div className="profile-card__avatar"><img src="/public/images/profile.png" alt="" height={115} width={115} style={{borderRadius:"60px"}}/></div>
             <p className="profile-card__name">{profile.name}</p>
             <p className="profile-card__role">Full Stack Developer</p>
             <div className="profile-card__line"></div>
