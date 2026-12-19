@@ -148,8 +148,8 @@ button, input, textarea { font: inherit; }
 .profile-card__top span:nth-child(2) { background: #ffc45c; }
 .profile-card__top span:nth-child(3) { background: #55c995; }
 .profile-card__avatar {
-  width: 105px;
-  height: 105px;
+  width: 125px;
+  height: 125px;
   margin: 0 auto 15px;
   display: flex;
   align-items: center;
